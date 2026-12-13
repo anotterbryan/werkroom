@@ -1,0 +1,47 @@
+<svg role="img" aria-label="Hey hunty! Welcome to the Werkroom, your number one stop for everything Drag Race! Ask me anything you want to know, I'm here to spill the T!" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760">
+<title>The Werkroom lipstick mirror</title>
+<defs>
+<style>.lipstick{font-family:'Dancing Script',cursive;font-weight:700;fill:#b3122e;text-anchor:middle}</style>
+<clipPath id="mir-glass-clip"><path d="M60,700 L60,290 A240,240 0 0 1 540,290 L540,700 Z"/></clipPath>
+</defs>
+<g id="mir-frame">
+<path id="mir-frame-gold" d="M34,726 L34,290 A266,266 0 0 1 566,290 L566,726 Z" fill="#e6d3a3"/>
+<path id="mir-frame-inner-edge" d="M60,700 L60,290 A240,240 0 0 1 540,290 L540,700 Z" fill="none" stroke="#c9ad6e" stroke-width="10"/>
+<path id="mir-frame-outer-edge" d="M34,726 L34,290 A266,266 0 0 1 566,290 L566,726 Z" fill="none" stroke="#c9ad6e" stroke-width="3"/>
+</g>
+<g id="mir-glass">
+<path id="mir-glass-surface" d="M60,700 L60,290 A240,240 0 0 1 540,290 L540,700 Z" fill="#eef0f3"/>
+</g>
+<g id="mir-reflections" clip-path="url(#mir-glass-clip)">
+<path id="mir-streak-1" d="M40,40 L130,40 L-10,300 L-100,300 Z" fill="#ffffff" opacity="0.75"/>
+<path id="mir-streak-2" d="M150,40 L172,40 L32,300 L10,300 Z" fill="#ffffff" opacity="0.75"/>
+<path id="mir-streak-3" d="M640,380 L660,380 L520,720 L500,720 Z" fill="#ffffff" opacity="0.6"/>
+<path id="mir-streak-4" d="M600,420 L650,420 L510,760 L460,760 Z" fill="#ffffff" opacity="0.5"/>
+</g>
+<g id="mir-message" transform="rotate(-4 300 420)">
+<g id="mir-line-1-greeting">
+<text id="mir-line-1-greeting-row-1" class="lipstick" x="300" y="250" font-size="86">Hey hunty!</text>
+</g>
+<g id="mir-line-2-welcome">
+<text id="mir-line-2-welcome-row-1" class="lipstick" x="300" y="336" font-size="40">Welcome to the Werkroom,</text>
+<text id="mir-line-2-welcome-row-2" class="lipstick" x="300" y="382" font-size="40">your #1 stop for</text>
+<text id="mir-line-2-welcome-row-3" class="lipstick" x="300" y="428" font-size="40">everything Drag Race!</text>
+</g>
+<g id="mir-line-3-spill-the-t">
+<text id="mir-line-3-spill-the-t-row-1" class="lipstick" x="300" y="502" font-size="40">Ask me anything you</text>
+<text id="mir-line-3-spill-the-t-row-2" class="lipstick" x="300" y="548" font-size="40">want to know, I’m here</text>
+<text id="mir-line-3-spill-the-t-row-3" class="lipstick" x="300" y="594" font-size="40">to spill the T!</text>
+</g>
+</g>
+<g id="mir-heart">
+<path id="mir-heart-stroke" d="M150,630 C138,606 106,612 112,638 C117,658 138,670 150,686 C162,670 184,657 190,637 C197,611 166,603 152,628 C149,634 147,638 145,643" fill="none" stroke="#b3122e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-10 150 650)"/>
+</g>
+<g id="mir-kiss-print">
+<g id="mir-kiss" transform="translate(448 652) rotate(-12) scale(1.15)">
+<path id="mir-kiss-upper-lip" d="M-48,0 C-38,-13 -22,-22 -9,-13 C-4,-18 4,-18 9,-13 C22,-22 38,-13 48,0 C32,3 14,2 0,4 C-14,2 -32,3 -48,0 Z" fill="#c42a44" opacity="0.9"/>
+<path id="mir-kiss-lower-lip" d="M-48,4 C-32,6 -14,5 0,7 C14,5 32,6 48,4 C37,24 17,31 0,31 C-17,31 -37,24 -48,4 Z" fill="#c42a44" opacity="0.9"/>
+<path id="mir-kiss-lip-lines" d="M-36,-3 q2,-4 4,-7 M-25,-9 q1,-5 3,-8 M-14,-10 q0,-3 1,-5 M13,-11 q-1,-3 -1,-5 M24,-10 q-1,-4 -2,-7 M35,-4 q-2,-3 -3,-6 M-33,12 q1,4 3,7 M-21,16 q0,5 1,10 M-7,18 q0,4 0,8 M6,18 q0,5 -1,9 M19,17 q-1,4 -1,8 M31,13 q-1,3 -3,7" stroke="#eef0f3" stroke-width="1.1" stroke-linecap="round" fill="none" opacity="0.85"/>
+<path id="mir-kiss-parting" d="M-46,3 C-24,5 24,5 46,3" stroke="#eef0f3" stroke-width="2.2" fill="none"/>
+</g>
+</g>
+</svg>
