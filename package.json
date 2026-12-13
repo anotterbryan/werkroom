@@ -1,0 +1,26 @@
+{
+  "name": "rpdr-tracking",
+  "version": "1.0.0",
+  "description": "A relational database of **RuPaul's Drag Race** (US main series, all 18 aired seasons) and an original, copyright-safe data-visualization website built from it.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anotterbryan/werkroom.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/anotterbryan/werkroom/issues"
+  },
+  "homepage": "https://github.com/anotterbryan/werkroom#readme",
+  "dependencies": {
+    "jsdom": "^29.1.1"
+  }
+}
