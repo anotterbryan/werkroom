@@ -4214,7 +4214,34 @@ function libFind(list,nq,pref){
   }
   return first;
 }
+/* "latest / newest / most recent <franchise>" -> that franchise's most recent season
+   (the most recent one with a winner when the question is about winning). */
+const LIB_FR_ALIASES=[["canada s drag race all stars","Canada's Drag Race All Stars"],["canadas drag race all stars","Canada's Drag Race All Stars"],
+  ["canadian all stars","Canada's Drag Race All Stars"],["canada all stars","Canada's Drag Race All Stars"],
+  ["france all stars","Drag Race France All Stars"],["slaysian","Drag Race Philippines: Slaysian Royale"],
+  ["canada vs","Canada vs the World"],["uk vs","UK vs the World"],["global all stars","Global All Stars"],
+  ["all stars","All Stars"],["allstars","All Stars"],["canada","Canada's Drag Race"],["canadian","Canada's Drag Race"],
+  ["down under","Drag Race Down Under"],["uk","Drag Race UK"],["espana","Drag Race España"],["spain","Drag Race España"],
+  ["france","Drag Race France"],["italia","Drag Race Italia"],["italy","Drag Race Italia"],["holland","Drag Race Holland"],
+  ["belgique","Drag Race Belgique"],["belgium","Drag Race Belgique"],["germany","Drag Race Germany"],
+  ["sverige","Drag Race Sverige"],["sweden","Drag Race Sverige"],["philippines","Drag Race Philippines"],
+  ["thailand","Drag Race Thailand"],["brasil","Drag Race Brasil"],["brazil","Drag Race Brasil"],["mexico","Drag Race México"]];
+function libLatest(nq){
+  const wantLatest=/\b(latest|newest|most recent|current|last|recent)\b/.test(nq);
+  if(!wantLatest&&/\d/.test(nq))return null;
+  const t=' '+nq.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ')+' ';
+  let fr=null;
+  for(const [k,v] of LIB_FR_ALIASES){if(t.includes(' '+k+' ')){fr=v;break;}}
+  const won0=/\b(won|win|winner|crown|crowned|champion)\b/.test(nq);
+  if(!wantLatest&&(!fr||(!won0&&D.seasons.filter(s=>s.franchise===fr).length!==1)))return null;
+  fr=fr||'US main';
+  const won=/\b(won|win|winner|crown|crowned|champion)\b/.test(nq);
+  const list=D.seasons.filter(s=>s.franchise===fr&&s.premiere_date&&s.premiere_date!=='-'&&(!won||(s.winner_id&&s.winner_id!=='-')))
+    .sort((a,b)=>b.premiere_date.localeCompare(a.premiere_date));
+  return list[0]||null;
+}
 function libSeason(nq){
+  {const L=libLatest(nq);if(L)return L;}
   const m=nq.match(/season (\d{1,2})/);
   if(m){const lbl='season '+m[1];
     const hits=LIB.seasons.filter(e=>e.n===lbl||e.n.endsWith(' '+lbl));
@@ -4505,7 +4532,7 @@ function libIntents(nq,Q,S,SO,C){
   // queen generic
   if(Q){const r=runsOf(Q);return {t:`${name(Q)}: ${r.map(c=>seasonName(c.season_id)+(c.placement?' #'+c.placement:'')).join('; ')}.${Q.hometown&&Q.hometown!=='-'?' From '+Q.hometown+'.':''}`,links:['queen:'+Q.queen_id]};}
   if(S){const w=S.winner_id&&S.winner_id!=='-'?` Winner: ${qname[S.winner_id]}.`:'';
-    return {t:`${S.season_label}: premiered ${S.premiere_date}, ${S.episode_count} episodes on ${S.platform}.`+w,links:['season:'+S.season_id]};}
+    return {t:(S.premiere_date>new Date().toISOString().slice(0,10)?`${S.season_label}: premieres ${S.premiere_date} on ${S.platform}.`:`${S.season_label}: premiered ${S.premiere_date}, `+((S.episode_count&&S.episode_count!=='-')?`${S.episode_count} episodes on ${S.platform}.`:`now airing on ${S.platform}.`))+w,links:['season:'+S.season_id]};}
   return null;
 }
 let _FACTS=null;
