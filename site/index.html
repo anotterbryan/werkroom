@@ -3908,7 +3908,7 @@ V({id:'trivia',title:'Trivia <em>Night</em>',kicker:'Play',icon:'sparkle',group:
         after.append(el('div',{style:'margin:12px 0 4px;font-size:13.5px;font-weight:700;color:'+(hit?'var(--mint)':'var(--rose)')},
           hit?'Condragulations — correct!':'Sashay… the answer is '+q.correct+'.'));
         const f=el('div',{style:'font-size:12.5px;color:rgba(247,240,230,.85);line-height:1.6'},q.fact+'  ');
-        f.append(el('span',{style:'color:var(--gold);text-decoration:underline;cursor:pointer',onclick:()=>go(q.link)},'explore →'));
+        f.append(el('span',{style:'color:var(--gold);text-decoration:underline;cursor:pointer',onclick:()=>go(q.link)},routeLabel(q.link)+' →'));
         after.append(f);
         if(state.teams>1){
           const tr=el('div',{class:'chip-row',style:'margin-top:10px;align-items:center'});
@@ -4079,6 +4079,15 @@ function libLatest(nq){
   const list=D.seasons.filter(s=>s.franchise===fr&&s.premiere_date&&s.premiere_date!=='-'&&(!won||(s.winner_id&&s.winner_id!=='-')))
     .sort((a,b)=>b.premiere_date.localeCompare(a.premiere_date));
   return list[0]||null;
+}
+/* readable label for an "explore" route: queen name, season name, or view title */
+function routeLabel(r){
+  const str=String(r||'');const i=str.indexOf(':');const id=i<0?str:str.slice(0,i),arg=i<0?'':str.slice(i+1);
+  if(id==='queen'&&arg)return (qname[arg]||'Her profile');
+  if(id==='season'&&arg)return seasonName(arg);
+  if(id==='region'&&arg)return arg;
+  if(id==='episode'&&arg){const e=D.episodes.find(x=>x.episode_id===arg);return e?(seasonName(e.season_id)+', episode '+e.episode_number):'The episode';}
+  const v=VIEWS.find(x=>x.id===id);return v?v.title.replace(/<[^>]+>/g,'').replace(/&amp;/g,'&'):'Explore';
 }
 function libSeason(nq){
   {const L=libLatest(nq);if(L)return L;}
@@ -4406,13 +4415,13 @@ V({id:'ask',title:'Ask the <em>Library</em>',kicker:'Play',icon:'book',group:'Pl
   const bub=(role,text,links)=>{const b=el('div',{style:`max-width:85%;padding:10px 14px;border-radius:14px;font-size:13.5px;line-height:1.6;${role==='user'?'align-self:flex-end;background:rgba(230,0,126,.18);border:1px solid rgba(230,0,126,.35)':role==='rose'?'align-self:flex-start;background:rgba(239,121,138,.07);border:1px dashed rgba(239,121,138,.4);color:var(--rose);font-style:italic;font-size:12px;padding:6px 12px':'align-self:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12)'}`},
       role==='rose'?'off the record — '+text:text);
     if(links&&links.length){const lr=el('div',{style:'margin-top:6px;display:flex;gap:10px;flex-wrap:wrap'});
-      links.forEach(l=>lr.append(el('span',{style:'cursor:pointer;color:var(--gold);text-decoration:underline;font-size:12px',onclick:()=>go(l)},'explore →')));b.append(lr);}
+      [...new Set(links)].forEach(l=>lr.append(el('span',{style:'cursor:pointer;color:var(--gold);text-decoration:underline;font-size:12px',onclick:()=>go(l)},routeLabel(l)+' →')));b.append(lr);}
     log.append(b);return b;};
   const cmpCard=cmp=>{const w=el('div',{style:'align-self:flex-start;display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:85%;width:100%'});
     cmp.forEach(x=>{const c=el('div',{style:'background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px 12px;font-size:12px;line-height:1.7'});
       c.append(el('div',{style:'font-family:var(--disp);font-weight:800;font-size:15px;color:var(--gold)'},x.name),
         el('div',{},x.seasons),el('div',{},x.wins+' challenge wins'),el('div',{},x.ls+' lip syncs won'),
-        el('span',{style:'cursor:pointer;color:var(--gold);text-decoration:underline;font-size:11.5px',onclick:()=>go('queen:'+x.id)},'explore →'));
+        el('span',{style:'cursor:pointer;color:var(--gold);text-decoration:underline;font-size:11.5px',onclick:()=>go('queen:'+x.id)},x.name+' →'));
       w.append(c);});
     log.append(w);};
   const push=(role,text,links)=>{_ASK.log.push({role,text,links});return bub(role,text,links);};
