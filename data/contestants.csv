@@ -366,14 +366,14 @@ AS10-Q0161,Q0161,AS10,11,7,"New York City, New York",1,0,0,0,,No,-,images/queens
 AS10-Q0173,Q0173,AS10,11,2,"Las Vegas, Nevada",0,1,0,0,,No,-,images/queens/AS10-Q0173.webp,0,34
 AS10-Q0159,Q0159,AS10,11,5,"New York City, New York",0,0,0,0,,No,-,images/queens/AS10-Q0159.webp,0,31
 AS10-Q0032,Q0032,AS10,11,4,"Atlanta, Georgia",0,0,0,0,,No,-,images/queens/AS10-Q0032.webp,0,43
-AS11-Q0071,Q0071,AS11,11,10,"Los Angeles, California",0,0,0,0,,No,-,images/queens/AS11-Q0071.webp,0,37
-AS11-Q0193,Q0193,AS11,11,11,"Chicago, Illinois",1,0,0,0,,No,-,images/queens/AS11-Q0193.webp,0,35
-AS11-Q0187,Q0187,AS11,11,8,"Los Angeles, California",1,1,0,0,,No,-,images/queens/AS11-Q0187.webp,10000,35
-AS11-Q0072,Q0072,AS11,11,9,"New York City, New York",1,0,0,0,,No,-,images/queens/AS11-Q0072.webp,0,52
-AS11-Q0222,Q0222,AS11,11,2,"Miami, Florida",0,1,0,0,,No,-,images/queens/AS11-Q0222.webp,500,28
-AS11-Q0017,Q0017,AS11,11,4,"Los Angeles, California",2,0,0,0,,No,-,images/queens/AS11-Q0017.webp,10500,44
-AS11-Q0202,Q0202,AS11,11,1,"Miami, Florida",0,1,0,0,,No,-,images/queens/AS11-Q0202.webp,500,29
-AS11-Q0019,Q0019,AS11,11,3,"Fort Worth, Texas",0,0,0,0,,No,Mystique Summers,images/queens/AS11-Q0019.webp,500,42
+AS11-Q0071,Q0071,AS11,9,10,"Los Angeles, California",0,0,0,0,,No,-,images/queens/AS11-Q0071.webp,0,37
+AS11-Q0193,Q0193,AS11,9,11,"Chicago, Illinois",1,0,0,0,,No,-,images/queens/AS11-Q0193.webp,0,35
+AS11-Q0187,Q0187,AS11,9,8,"Los Angeles, California",1,1,0,0,,No,-,images/queens/AS11-Q0187.webp,10000,35
+AS11-Q0072,Q0072,AS11,9,9,"New York City, New York",1,0,0,0,,No,-,images/queens/AS11-Q0072.webp,0,52
+AS11-Q0222,Q0222,AS11,9,2,"Miami, Florida",0,1,0,0,,No,-,images/queens/AS11-Q0222.webp,500,28
+AS11-Q0017,Q0017,AS11,9,4,"Los Angeles, California",2,0,0,0,,No,-,images/queens/AS11-Q0017.webp,10500,44
+AS11-Q0202,Q0202,AS11,9,1,"Miami, Florida",0,1,0,0,,No,-,images/queens/AS11-Q0202.webp,500,29
+AS11-Q0019,Q0019,AS11,9,3,"Fort Worth, Texas",0,0,0,0,,No,Mystique Summers,images/queens/AS11-Q0019.webp,500,42
 CA01-Q0242,Q0242,CA01,1,1,"Toronto, Ontario",2,1,0,2,,No,-,images/queens/CA01-Q0242.webp,-,28
 CA01-Q0243,Q0243,CA01,2,10,"Montreal, Quebec",3,1,0,2,,No,-,images/queens/CA01-Q0243.webp,-,32
 CA01-Q0244,Q0244,CA01,2,7,"Toronto, Ontario",1,5,0,0,,No,-,images/queens/CA01-Q0244.webp,-,29
@@ -584,16 +584,16 @@ UW03-Q0411,Q0411,UW03,7,9,"Aguascalientes, Mexico",0,0,1,2,UW03E05,No,-,images/q
 UW03-Q0351,Q0351,UW03,8,7,"Clitheroe, United Kingdom",0,2,0,1,UW03E04,No,-,images/queens/UW03-Q0351.webp,-,26
 UW03-Q0410,Q0410,UW03,9,8,"Quezon City, Philippines",0,0,1,1,UW03E03,No,-,images/queens/UW03-Q0410.webp,-,35
 UW03-Q0281,Q0281,UW03,10,10,"Edmonton, Canada",0,0,0,1,UW03E02,No,-,images/queens/UW03-Q0281.webp,-,47
-AS11-Q0130,Q0130,AS11,,6,"Dallas, Texas",1,0,0,0,,No,-,images/queens/AS11-Q0130.webp,-,38
-AS11-Q0142,Q0142,AS11,,7,"Los Angeles, California",2,0,0,0,,No,-,images/queens/AS11-Q0142.webp,-,35
-AS11-Q0203,Q0203,AS11,,5,"New York City, New York",3,0,0,0,,No,-,images/queens/AS11-Q0203.webp,-,28
-AS11-Q0211,Q0211,AS11,,-,"Los Angeles, California",0,0,0,0,,No,-,images/queens/AS11-Q0211.webp,-,35
-AS11-Q0175,Q0175,AS11,,-,"New York City, New York",0,0,0,0,,No,-,images/queens/AS11-Q0175.webp,-,26
-AS11-Q0166,Q0166,AS11,,-,"Phoenix, Arizona",0,0,0,0,,No,-,images/queens/AS11-Q0166.webp,-,35
-AS11-Q0078,Q0078,AS11,,-,"Dallas, Texas",0,0,0,0,,No,-,images/queens/AS11-Q0078.webp,-,43
-AS11-Q0214,Q0214,AS11,,-,"Leeds, Alabama",0,0,0,0,,No,-,images/queens/AS11-Q0214.webp,-,26
-AS11-Q0133,Q0133,AS11,,-,"New York City, New York",0,0,0,0,,No,-,images/queens/AS11-Q0133.webp,-,48
-AS11-Q0131,Q0131,AS11,,12,"Houston, Texas",1,0,0,0,,No,-,images/queens/AS11-Q0131.webp,-,35
+AS11-Q0130,Q0130,AS11,5,6,"Dallas, Texas",1,0,0,3,,No,-,images/queens/AS11-Q0130.webp,-,38
+AS11-Q0142,Q0142,AS11,1,7,"Los Angeles, California",4,0,0,0,,No,-,images/queens/AS11-Q0142.webp,-,35
+AS11-Q0203,Q0203,AS11,5,5,"New York City, New York",3,0,0,1,,No,-,images/queens/AS11-Q0203.webp,-,28
+AS11-Q0211,Q0211,AS11,9,-,"Los Angeles, California",1,0,0,0,,No,-,images/queens/AS11-Q0211.webp,-,35
+AS11-Q0175,Q0175,AS11,3,-,"New York City, New York",1,0,0,1,,No,-,images/queens/AS11-Q0175.webp,-,26
+AS11-Q0166,Q0166,AS11,2,-,"Phoenix, Arizona",0,1,0,0,,No,-,images/queens/AS11-Q0166.webp,-,35
+AS11-Q0078,Q0078,AS11,8,-,"Dallas, Texas",2,1,0,1,AS11E10,No,-,images/queens/AS11-Q0078.webp,-,43
+AS11-Q0214,Q0214,AS11,7,-,"Leeds, Alabama",2,0,0,1,AS11E11,No,-,images/queens/AS11-Q0214.webp,-,26
+AS11-Q0133,Q0133,AS11,9,-,"New York City, New York",0,0,0,0,,No,-,images/queens/AS11-Q0133.webp,-,48
+AS11-Q0131,Q0131,AS11,3,12,"Houston, Texas",1,0,0,1,,No,-,images/queens/AS11-Q0131.webp,-,35
 DU01-Q0412,Q0412,DU01,1,7,"Auckland, New Zealand",1,2,0,1,,No,-,images/queens/DU01-Q0412.webp,30000,34
 DU01-Q0413,Q0413,DU01,2,1,"Melbourne, Australia",0,2,1,1,2,No,-,images/queens/DU01-Q0413.webp,0,28
 DU01-Q0414,Q0414,DU01,2,10,"Melbourne, Australia",1,1,3,1,,No,-,images/queens/DU01-Q0414.webp,3000,32
