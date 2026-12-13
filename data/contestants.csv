@@ -961,3 +961,12 @@ MX02-Q0722,Q0722,MX02,10,10,"Querétaro City, QT",0,1,0,1,4,No,-,images/queens/M
 MX02-Q0723,Q0723,MX02,11,6,"Monterrey, NL",0,0,0,1,3,No,-,images/queens/MX02-Q0723.webp,0,31
 MX02-Q0724,Q0724,MX02,12,3,"Mexico City, DF",0,0,0,1,2,Yes,-,images/queens/MX02-Q0724.webp,9000,33
 MX02-Q0725,Q0725,MX02,13,8,"Aguascalientes, AG",0,0,0,1,1,No,-,images/queens/MX02-Q0725.webp,0,23
+CAAS01-Q0278,Q0278,CAAS01,1,-,"Toronto, Ontario",3,1,0,1,,No,-,-,-,26
+CAAS01-Q0280,Q0280,CAAS01,2,-,"Calgary, Alberta",2,0,1,1,,No,-,-,-,25
+CAAS01-Q0266,Q0266,CAAS01,3,-,"Toronto, Ontario",1,3,0,1,,No,-,-,-,41
+CAAS01-Q0302,Q0302,CAAS01,3,-,"Moncton, New Brunswick",1,2,0,1,,No,-,-,-,27
+CAAS01-Q0297,Q0297,CAAS01,5,-,"Vancouver, British Columbia",0,0,2,2,CAAS01E05,No,-,-,-,34
+CAAS01-Q0289,Q0289,CAAS01,6,-,"Toronto, Ontario",0,0,0,2,CAAS01E04,No,-,-,-,23
+CAAS01-Q0252,Q0252,CAAS01,7,-,"Port Hope, Ontario",0,0,1,1,CAAS01E03,Yes,-,-,-,37
+CAAS01-Q0255,Q0255,CAAS01,8,-,"Montreal, Quebec",1,0,0,1,CAAS01E02,No,-,-,-,31
+CAAS01-Q0146,Q0146,CAAS01,9,-,"New York City, United States",0,0,0,1,CAAS01E01,No,-,-,-,40
