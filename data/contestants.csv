@@ -241,6 +241,20 @@ US18-Q0236,Q0236,US18,11,12,"Indianapolis, IN",0,1,0,2,6,No,-,images/queens/US18
 US18-Q0237,Q0237,US18,12,10,"Boston, MA",0,0,0,2,4,No,-,images/queens/US18-Q0237.webp,2000,25
 US18-Q0238,Q0238,US18,13,11,"Philadelphia, PA",0,0,0,3,3,No,-,images/queens/US18-Q0238.webp,2000,29
 US18-Q0239,Q0239,US18,14,7,"New York, NY",0,0,0,1,2,No,-,images/queens/US18-Q0239.webp,2000,37
+US19-Q0726,Q0726,US19,-,-,"Rochester, NY",0,0,0,0,,No,-,-,0,62
+US19-Q0727,Q0727,US19,-,-,"Honolulu, HI",0,0,0,0,,No,-,-,0,-
+US19-Q0728,Q0728,US19,-,-,"New York City, NY",0,0,0,0,,No,-,-,0,-
+US19-Q0729,Q0729,US19,-,-,"San Diego, CA",0,0,0,0,,No,-,-,0,-
+US19-Q0730,Q0730,US19,-,-,"Seattle, WA",0,0,0,0,,No,-,-,0,-
+US19-Q0731,Q0731,US19,-,-,"Brooklyn, NY",0,0,0,0,,No,-,-,0,-
+US19-Q0732,Q0732,US19,-,-,"Grand Rapids, MI",0,0,0,0,,No,-,-,0,-
+US19-Q0733,Q0733,US19,-,-,"Orlando, FL",0,0,0,0,,No,-,-,0,-
+US19-Q0734,Q0734,US19,-,-,"Minneapolis, MN",0,0,0,0,,No,-,-,0,-
+US19-Q0735,Q0735,US19,-,-,"Memphis, TN",0,0,0,0,,No,-,-,0,-
+US19-Q0736,Q0736,US19,-,-,"Birmingham, AL",0,0,0,0,,No,-,-,0,-
+US19-Q0737,Q0737,US19,-,-,"Columbus, OH",0,0,0,0,,No,-,-,0,-
+US19-Q0738,Q0738,US19,-,-,"Los Angeles, CA",0,0,0,0,,No,-,-,0,-
+US19-Q0739,Q0739,US19,-,-,"Chicago, IL",0,0,0,0,,No,-,-,0,-
 AS05-Q0103,Q0103,AS05,1,1,"Chicago, Illinois",2,0,0,3,,No,-,images/queens/AS05-Q0103.webp,130000,30
 AS05-Q0012,Q0012,AS05,2,7,"Boston, Massachusetts",1,2,0,3,,No,-,images/queens/AS05-Q0012.webp,0,34
 AS05-Q0118,Q0118,AS05,2,2,"New York City, New York",3,1,0,1,,No,-,images/queens/AS05-Q0118.webp,40000,35
