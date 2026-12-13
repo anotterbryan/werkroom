@@ -418,6 +418,80 @@ button.tab,select,input[type=text],button.opt,.frtog,.sea-chip{color:#2a2226}
 .halo svg{width:22px;height:12px}
 .st-MISSC{background:#fff3d6;color:#6b4e12;border:1px solid #e0c27a}
 @media (prefers-reduced-motion: reduce){.sp-fill,.sp-hearts span,.lp-tile{transition:none!important}.sp-hearts span{transform:none}}
+/* ================= PLAY LAYER: hover, press, reveal, sparkle ================= */
+:root{--lift:0 18px 38px -16px rgba(179,18,46,.38),0 2px 8px -2px rgba(179,18,46,.12);--ease:cubic-bezier(.2,.8,.2,1)}
+/* cards and tiles rise, glow and tilt toward the pointer */
+.card,.lp-tile,.lp-crown{transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .2s,background .2s}
+.card:hover,.lp-tile:hover{transform:translateY(-5px) perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));
+  box-shadow:var(--lift);border-color:#d4537e}
+.lp-tile{position:relative;overflow:hidden}
+.lp-tile::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;
+  background:radial-gradient(220px circle at var(--mx,50%) var(--my,50%),rgba(212,83,126,.16),transparent 60%)}
+.lp-tile:hover::after{opacity:1}
+.lp-tile .t{transition:color .2s,letter-spacing .3s var(--ease)}
+.lp-tile:hover .t{color:#8e0e24;letter-spacing:.3px}
+.lp-crown:hover{background:#fdf2f6;transform:translateX(4px)}
+.lp-crown .av{transition:transform .3s var(--ease)}
+.lp-crown:hover .av{transform:rotate(-8deg) scale(1.08)}
+/* links and clickable text: colour shift + lipstick underline that swipes in */
+main a,main [onclick],.lp-crown .n{transition:color .18s}
+main a:not(.lp-tile):hover,main span[onclick]:hover,main td[onclick]:hover,main div[onclick]:not(.card):not(.lp-tile):hover{color:#b3122e}
+main a:not(.lp-tile),main td[onclick],main span[onclick]{background-image:linear-gradient(#d4537e,#d4537e);background-size:0 1.5px;
+  background-position:0 100%;background-repeat:no-repeat;transition:background-size .3s var(--ease),color .18s}
+main a:not(.lp-tile):hover,main td[onclick]:hover,main span[onclick]:hover{background-size:100% 1.5px}
+/* buttons, chips, pills: bounce on hover, squish on press */
+button,.lp-chip,.pill,.tab,.frtog,.sea-chip,.lp-tabs a,.lp-bottom a{transition:transform .18s var(--ease),background .18s,color .18s,border-color .18s,box-shadow .18s}
+.lp-chip:hover,button.tab:hover,.frtog:hover,.sea-chip:hover{transform:translateY(-2px);box-shadow:0 6px 14px -8px rgba(179,18,46,.5)}
+.lp-chip:hover{background:#fff;color:#b3122e}
+button:active,.lp-chip:active,.lp-tile:active,.lp-tabs a:active{transform:scale(.96)}
+.lp-tabs a{position:relative}
+.lp-tabs a:not(.on)::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:2px;border-radius:2px;background:#b3122e;
+  transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
+.lp-tabs a:not(.on):hover::after{transform:scaleX(1)}
+.lp-brand{transition:transform .3s var(--ease)}
+.lp-brand:hover{transform:rotate(-3deg) scale(1.04)}
+.lp-search{transition:box-shadow .25s,transform .25s var(--ease)}
+.lp-search:focus-within{box-shadow:0 0 0 5px rgba(212,83,126,.15),0 14px 30px -18px rgba(179,18,46,.5);transform:translateY(-1px)}
+.lp-search button:hover{transform:translateY(-2px) rotate(-6deg)}
+/* table rows and status chips */
+tr td{transition:background .15s}
+tr:hover td{background:#fdf2f6!important}
+.st{transition:transform .15s var(--ease),box-shadow .15s}
+.st:hover{transform:scale(1.12);box-shadow:0 4px 10px -4px rgba(42,34,38,.35);position:relative;z-index:2}
+/* scroll reveal */
+.lp-reveal{opacity:0;transform:translateY(18px)}
+.lp-reveal.in{opacity:1;transform:none;transition:opacity .6s var(--ease),transform .6s var(--ease)}
+/* the mirror comes alive: lines write in, heart draws itself, kiss lands, shine sweeps */
+.lp-mirror text{opacity:0;animation:lp-write .7s var(--ease) forwards}
+#mir-line-1-greeting-row-1{animation-delay:.15s}
+#mir-line-2-welcome-row-1{animation-delay:.55s}#mir-line-2-welcome-row-2{animation-delay:.75s}#mir-line-2-welcome-row-3{animation-delay:.95s}
+#mir-line-3-spill-the-t-row-1{animation-delay:1.3s}#mir-line-3-spill-the-t-row-2{animation-delay:1.5s}#mir-line-3-spill-the-t-row-3{animation-delay:1.7s}
+@keyframes lp-write{from{opacity:0;transform:translateY(10px);filter:blur(3px)}to{opacity:1;transform:none;filter:none}}
+#mir-heart-stroke{stroke-dasharray:1;stroke-dashoffset:1;animation:lp-draw 1.2s ease-in-out 2.1s forwards}
+@keyframes lp-draw{to{stroke-dashoffset:0}}
+#mir-kiss{opacity:0;animation:lp-kiss .5s cubic-bezier(.3,1.6,.5,1) 2.9s forwards}
+@keyframes lp-kiss{from{opacity:0;transform:translate(448px,652px) rotate(-12deg) scale(1.9)}to{opacity:1;transform:translate(448px,652px) rotate(-12deg) scale(1.15)}}
+#mir-heart,#mir-kiss-print{cursor:pointer}
+#mir-heart:hover #mir-heart-stroke{animation:lp-beat .8s ease-in-out infinite;stroke-dashoffset:0;transform-origin:150px 650px}
+@keyframes lp-beat{0%,100%{transform:rotate(-10deg) scale(1)}30%{transform:rotate(-10deg) scale(1.15)}60%{transform:rotate(-10deg) scale(.97)}}
+#mir-reflections{transition:transform 1.2s var(--ease)}
+.lp-mirror:hover #mir-reflections{transform:translateX(70px)}
+.lp-mirror svg{transition:transform .5s var(--ease),filter .5s}
+.lp-mirror:hover svg{transform:translateY(-4px) rotate(-.6deg);filter:drop-shadow(0 18px 26px rgba(179,18,46,.18))}
+/* hearts burst (click) and sparkle trail */
+.lp-burst{position:fixed;pointer-events:none;z-index:9999;font-size:16px;color:#b3122e;will-change:transform,opacity;
+  animation:lp-fly .9s var(--ease) forwards}
+@keyframes lp-fly{from{opacity:1;transform:translate(-50%,-50%) scale(.6)}to{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.2) rotate(var(--rot))}}
+.lp-spark{position:fixed;pointer-events:none;z-index:9998;width:6px;height:6px;border-radius:50%;
+  background:radial-gradient(circle,#fff 0 30%,#d4537e 60%,transparent 70%);animation:lp-spark .7s ease-out forwards}
+@keyframes lp-spark{from{opacity:.9;transform:translate(-50%,-50%) scale(1)}to{opacity:0;transform:translate(-50%,calc(-50% + 14px)) scale(.2)}}
+@media (prefers-reduced-motion: reduce){
+  .lp-mirror text,#mir-heart-stroke,#mir-kiss{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}
+  #mir-kiss{transform:translate(448px,652px) rotate(-12deg) scale(1.15)}
+  .card:hover,.lp-tile:hover,.lp-mirror:hover svg{transform:none}
+  .lp-reveal{opacity:1;transform:none}
+  .lp-burst,.lp-spark{display:none}
+}
 </style>
 </head>
 <body>
@@ -5143,7 +5217,7 @@ function tributeCell(c,e,eps){
 </g>
 </g>
 <g id="mir-heart">
-<path id="mir-heart-stroke" d="M150,630 C138,606 106,612 112,638 C117,658 138,670 150,686 C162,670 184,657 190,637 C197,611 166,603 152,628 C149,634 147,638 145,643" fill="none" stroke="#b3122e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-10 150 650)"/>
+<path id="mir-heart-stroke" pathLength="1" d="M150,630 C138,606 106,612 112,638 C117,658 138,670 150,686 C162,670 184,657 190,637 C197,611 166,603 152,628 C149,634 147,638 145,643" fill="none" stroke="#b3122e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-10 150 650)"/>
 </g>
 <g id="mir-kiss-print">
 <g id="mir-kiss" transform="translate(448 652) rotate(-12) scale(1.15)">
@@ -5256,6 +5330,43 @@ lpWrap('survivors',m=>{
   lpAfterHead(m,card);
   all.forEach(([spans,row])=>spans.forEach((s,i)=>{if(LP_REDUCED)s.classList.add('on');else setTimeout(()=>s.classList.add('on'),300+row*90+i*60);}));
 });
+
+/* ---------- PLAY LAYER: tilt, glow-follow, scroll reveal, heart bursts, sparkle trail ---------- */
+(function(){
+  if(LP_REDUCED)return;
+  /* pointer-following tilt + glow on tiles and cards */
+  document.addEventListener('pointermove',e=>{
+    const t=e.target.closest&&e.target.closest('.lp-tile,.card');if(!t||t.offsetHeight>420)return;
+    const r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+    t.style.setProperty('--mx',(x*100)+'%');t.style.setProperty('--my',(y*100)+'%');
+    t.style.setProperty('--ry',((x-.5)*6).toFixed(2)+'deg');t.style.setProperty('--rx',((.5-y)*6).toFixed(2)+'deg');
+  },{passive:true});
+  document.addEventListener('pointerout',e=>{const t=e.target.closest&&e.target.closest('.lp-tile,.card');
+    if(t&&!t.contains(e.relatedTarget)){t.style.setProperty('--rx','0deg');t.style.setProperty('--ry','0deg');}},{passive:true});
+  /* heart burst on clicks of tiles, chips, crowns, the mirror heart and kiss */
+  const burst=(x,y,n=8,glyph='♥')=>{for(let i=0;i<n;i++){const a=Math.PI*2*i/n+Math.random()*.6,d=36+Math.random()*34;
+    const s=document.createElement('span');s.className='lp-burst';s.textContent=Math.random()<.25?'✦':glyph;
+    s.style.left=x+'px';s.style.top=y+'px';s.style.setProperty('--dx',Math.cos(a)*d+'px');s.style.setProperty('--dy',Math.sin(a)*d+'px');
+    s.style.setProperty('--rot',(Math.random()*80-40)+'deg');s.style.fontSize=(12+Math.random()*10)+'px';
+    document.body.append(s);setTimeout(()=>s.remove(),950);}};
+  document.addEventListener('click',e=>{
+    const t=e.target.closest&&e.target.closest('.lp-tile,.lp-chip,.lp-crown,.lp-search button,#mir-heart,#mir-kiss-print,.sp-hearts span,.lp-brand');
+    if(t)burst(e.clientX,e.clientY,t.id==='mir-kiss-print'?12:8,t.id==='mir-kiss-print'?'💋':'♥');
+  });
+  /* soft sparkle trail over the mirror and the explore tiles */
+  let last=0;
+  document.addEventListener('pointermove',e=>{
+    if(e.pointerType!=='mouse')return;const now=performance.now();if(now-last<45)return;
+    if(!(e.target.closest&&e.target.closest('.lp-mirror,.lp-tile')))return;last=now;
+    const s=document.createElement('span');s.className='lp-spark';s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';
+    document.body.append(s);setTimeout(()=>s.remove(),720);},{passive:true});
+  /* scroll reveal: cards and tiles rise into view */
+  const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}}),{rootMargin:'0px 0px -8% 0px'}):null;
+  const arm=()=>{if(!io)return;document.querySelectorAll('#main .card:not(.lp-reveal),#main .lp-tile:not(.lp-reveal)').forEach((c,i)=>{
+    const r=c.getBoundingClientRect();if(r.top<innerHeight*.92)return;   /* already on screen: leave as is */
+    c.classList.add('lp-reveal');c.style.transitionDelay=Math.min(i%6,5)*45+'ms';io.observe(c);});};
+  const _g=go;go=function(r){_g(r);requestAnimationFrame(arm);};
+})();
 
 buildNav();
 go((location.hash||'#home').slice(1));

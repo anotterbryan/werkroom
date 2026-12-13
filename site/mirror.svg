@@ -34,7 +34,7 @@
 </g>
 </g>
 <g id="mir-heart">
-<path id="mir-heart-stroke" d="M150,630 C138,606 106,612 112,638 C117,658 138,670 150,686 C162,670 184,657 190,637 C197,611 166,603 152,628 C149,634 147,638 145,643" fill="none" stroke="#b3122e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-10 150 650)"/>
+<path id="mir-heart-stroke" pathLength="1" d="M150,630 C138,606 106,612 112,638 C117,658 138,670 150,686 C162,670 184,657 190,637 C197,611 166,603 152,628 C149,634 147,638 145,643" fill="none" stroke="#b3122e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-10 150 650)"/>
 </g>
 <g id="mir-kiss-print">
 <g id="mir-kiss" transform="translate(448 652) rotate(-12) scale(1.15)">

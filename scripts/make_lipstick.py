@@ -133,6 +133,7 @@ button.tab,select,input[type=text],button.opt,.frtog,.sea-chip{color:#2a2226}
 .st-MISSC{background:#fff3d6;color:#6b4e12;border:1px solid #e0c27a}
 @media (prefers-reduced-motion: reduce){.sp-fill,.sp-hearts span,.lp-tile{transition:none!important}.sp-hearts span{transform:none}}
 """
+THEME += (ROOT / "scripts/lipstick_play.css").read_text(encoding="utf-8")
 sub("</style>", THEME + "</style>", 1)
 
 # ---------- 3. header, bottom tab bar, More sheet ----------
@@ -159,7 +160,7 @@ sub("${st?`<span class=\"st st-${st}\" style=\"min-width:0;width:100%\">${st}</s
     "${st?`<span class=\"st st-${st}\" style=\"min-width:0;width:100%\">${st}</span>`:tributeCell(c,e,eps)}", 1)
 
 # ---------- 5. new JS (before the initial buildNav/go) ----------
-JS = (ROOT / "scripts/lipstick.js").read_text(encoding="utf-8").replace("__MIRROR__", MIRROR.replace("`", "\\`"))
+JS = ((ROOT / "scripts/lipstick.js").read_text(encoding="utf-8") + "\n" + (ROOT / "scripts/lipstick_play.js").read_text(encoding="utf-8")).replace("__MIRROR__", MIRROR.replace("`", "\\`"))
 sub("buildNav();\ngo((location.hash||'#home').slice(1));", JS + "\nbuildNav();\ngo((location.hash||'#home').slice(1));", 1)
 
 sub("<title>THE WERKROOM — A Drag Race Data Observatory</title>", "<title>The Werkroom — your #1 stop for everything Drag Race</title>", 1)
