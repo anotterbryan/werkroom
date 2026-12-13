@@ -982,3 +982,15 @@ PH04-Q0748,Q0748,PH04,9,-,"Baltimore, United States",0,0,0,2,5,No,-,-,-,46
 PH04-Q0749,Q0749,PH04,10,-,"Cavite City, Cavite",0,0,0,1,4,No,-,-,-,30
 PH04-Q0750,Q0750,PH04,11,-,"Davao City, Davao Del Sur",0,0,0,1,3,No,-,-,-,23
 PH04-Q0751,Q0751,PH04,-,-,"Cagayan de Oro, Misamis Oriental",0,0,0,0,,Yes,-,-,-,27
+CA07-Q0752,Q0752,CA07,-,-,"Vancouver, British Columbia",0,0,1,0,,No,-,-,-,31
+CA07-Q0753,Q0753,CA07,-,-,"Vancouver, British Columbia",2,0,0,0,,No,-,-,-,25
+CA07-Q0754,Q0754,CA07,-,-,"Shediac, New Brunswick",0,0,0,0,,No,-,-,-,31
+CA07-Q0755,Q0755,CA07,-,-,"Vancouver, British Columbia",0,0,1,0,,No,-,-,-,31
+CA07-Q0756,Q0756,CA07,-,-,"Toronto, Ontario",0,0,0,0,,No,-,-,-,30
+CA07-Q0757,Q0757,CA07,-,-,"Montreal, Quebec",0,0,0,0,,No,-,-,-,36
+CA07-Q0310,Q0310,CA07,-,-,"Montreal, Quebec",0,1,0,0,,No,-,-,-,26
+CA07-Q0758,Q0758,CA07,-,-,"Toronto, Ontario",1,0,0,0,,No,-,-,-,24
+CA07-Q0759,Q0759,CA07,-,-,"Edmonton, Alberta",1,0,0,2,,No,-,-,-,30
+CA07-Q0760,Q0760,CA07,10,-,"Deer Lake, Newfoundland and Labrador",0,0,1,1,CA07E04,No,-,-,-,38
+CA07-Q0761,Q0761,CA07,11,-,"St. John's, Newfoundland and Labrador",0,0,0,2,CA07E03,No,-,-,-,22
+CA07-Q0762,Q0762,CA07,12,-,"Toronto, Ontario",0,0,0,1,CA07E02,No,-,-,-,34
